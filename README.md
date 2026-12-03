@@ -25,12 +25,7 @@
 </picture>
 
 
-<p align="center">
-  <sub>Made it this far? Let's connect! <a href="https://www.linkedin.com/in/hashimzaman/">LinkedIn</a> · <a href="https://www.instagram.com/_45_1_.24_4n/">Instagram</a></sub>
-</p>
-
-
-<!-- <table>
+!-- <table>
   <td width="34.25%">
       <img src="https://images.unsplash.com/vector-1793617029992-080e067eb92d?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" width="100%">
     </td>
@@ -40,7 +35,7 @@
   </tr>
 </table>
 
-<p align="left">
+<p align="center">
   <sub><sup> 
     L: Illustration by <a href="https://unsplash.com/@underthesky07">Anupa Paul</a> on
     <a href="https://unsplash.com">Unsplash</a>
@@ -48,6 +43,8 @@
     R: Image by <a href="https://unsplash.com/@alexshuperart">Alex Shuper</a> on
     <a href="https://unsplash.com">Unsplash</a>
   </sup></sub>
-</p> -->
+</p>
 
-
+<p align="center">
+  <sub>Made it this far? Let's connect! <a href="https://www.linkedin.com/in/hashimzaman/">LinkedIn</a> · <a href="https://www.instagram.com/_45_1_.24_4n/">Instagram</a></sub>
+</p>
