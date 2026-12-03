@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <sub>Curious about my background and experience? Take a look at my <a href="./src/Zaman_CV_4git.pdf">CV</a>, or explore the curation of different technologies, tools, and technical domains I work with:</sub>
+  <sub>Since you're here, why not check out my <a href="https://github.com/hashimzmn?tab=repositories">repositories</a>? Each project represents an attempt to give structure and purpose to an otherwise spontaneous spark of inspiration. Or, perhaps, curious about my background and experience? Take a look at my <a href="./src/Zaman_CV_4git.pdf">CV</a>. Not in the mood for either? Explore the curation of different technologies, tools, and technical domains I work with in the table below:</sub>
 </p>
 
 <p align="center"><code>// a few things i work with //</code></p>
