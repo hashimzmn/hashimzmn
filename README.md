@@ -1,6 +1,8 @@
 <p align="center"><code>// ai masters @ jku linz //</code></p>
 
-Finding structure in complexity, meaning in data, and intelligence in computation.
+<p align="center">
+  Finding structure in complexity, meaning in data, and intelligence in computation.
+</p>
 
 <p align="center">
   <img src="attention.gif" alt="The geometry of attention" width="50%">
