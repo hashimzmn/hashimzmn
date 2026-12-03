@@ -1,7 +1,7 @@
 <p align="center"><code>// ai masters @ jku linz //</code></p>
 
 <p align="center">
-  Finding structure in complexity, meaning in data, and intelligence in computation.
+  <sub>Finding structure in complexity, meaning in data, and intelligence in computation.</sub>
 </p>
 
 <p align="center">
