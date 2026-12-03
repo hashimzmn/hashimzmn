@@ -24,6 +24,6 @@
   <img alt="Technical Skills" src="./src/skills_dark.svg" width="100%">
 </picture>
 
-<p align="center">
+<!-- <p align="center">
   <sub>Made it this far? Let's connect! <a href="https://www.linkedin.com/in/hashimzaman/">LinkedIn</a> · <a href="https://www.instagram.com/_45_1_.24_4n/">Instagram</a></sub>
-</p>
+</p> -->
